@@ -825,4 +825,12 @@ font-size: 12px;
 font-weight: 600;
 
 }
+#footer {
+    height: 130vh;
+}
+.section-hero h1 {
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 80px;
+}
    }    
