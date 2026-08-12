@@ -6,19 +6,8 @@
         display: none;
     }
 
-    .section-1 {
-        flex-direction: column;
-        width: 100%;
-    }
 
-    .section-hero {
-        width: 100%;
-    }
-
-    .section-1-images {
-        width: 100%;
-    }
-
+  
     .icon i{
         display: block;
      
